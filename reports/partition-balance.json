@@ -1,0 +1,94 @@
+{
+  "mapreduce": {
+    "partitions": [
+      {
+        "file": "part-r-00000",
+        "groups": 45058,
+        "contributions": 5800859
+      },
+      {
+        "file": "part-r-00001",
+        "groups": 45055,
+        "contributions": 5675882
+      },
+      {
+        "file": "part-r-00002",
+        "groups": 45045,
+        "contributions": 5799133
+      },
+      {
+        "file": "part-r-00003",
+        "groups": 45039,
+        "contributions": 5584254
+      },
+      {
+        "file": "part-r-00004",
+        "groups": 45039,
+        "contributions": 6426215
+      },
+      {
+        "file": "part-r-00005",
+        "groups": 45040,
+        "contributions": 8044093
+      },
+      {
+        "file": "part-r-00006",
+        "groups": 45042,
+        "contributions": 6478542
+      },
+      {
+        "file": "part-r-00007",
+        "groups": 45054,
+        "contributions": 6191022
+      }
+    ],
+    "max_to_mean_groups": 1.0002552917540763,
+    "max_to_mean_contributions": 1.28705488
+  },
+  "spark": {
+    "partitions": [
+      {
+        "file": "part-00000-dad1c643-7887-4bcb-9ff0-eebee653a039-c000.txt",
+        "groups": 45191,
+        "contributions": 7717687
+      },
+      {
+        "file": "part-00001-dad1c643-7887-4bcb-9ff0-eebee653a039-c000.txt",
+        "groups": 45379,
+        "contributions": 7944152
+      },
+      {
+        "file": "part-00002-dad1c643-7887-4bcb-9ff0-eebee653a039-c000.txt",
+        "groups": 45002,
+        "contributions": 6016027
+      },
+      {
+        "file": "part-00003-dad1c643-7887-4bcb-9ff0-eebee653a039-c000.txt",
+        "groups": 44890,
+        "contributions": 4654885
+      },
+      {
+        "file": "part-00004-dad1c643-7887-4bcb-9ff0-eebee653a039-c000.txt",
+        "groups": 44999,
+        "contributions": 6366864
+      },
+      {
+        "file": "part-00005-dad1c643-7887-4bcb-9ff0-eebee653a039-c000.txt",
+        "groups": 45080,
+        "contributions": 6705253
+      },
+      {
+        "file": "part-00006-dad1c643-7887-4bcb-9ff0-eebee653a039-c000.txt",
+        "groups": 44831,
+        "contributions": 6170086
+      },
+      {
+        "file": "part-00007-dad1c643-7887-4bcb-9ff0-eebee653a039-c000.txt",
+        "groups": 45000,
+        "contributions": 4425046
+      }
+    ],
+    "max_to_mean_groups": 1.0073812615852509,
+    "max_to_mean_contributions": 1.27106432
+  }
+}

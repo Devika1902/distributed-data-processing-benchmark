@@ -1,0 +1,92 @@
+{
+  "metadata": {
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+    "logical_cpus": 16,
+    "physical_cpus": 12,
+    "total_memory_bytes": 16831942656,
+    "available_memory_at_start": 1592176640,
+    "java": "openjdk version \"21.0.7\" 2025-04-15 LTS\nOpenJDK Runtime Environment Temurin-21.0.7+6 (build 21.0.7+6-LTS)\nOpenJDK 64-Bit Server VM Temurin-21.0.7+6 (build 21.0.7+6-LTS, mixed mode, sharing)",
+    "heap": "640m",
+    "mode": "single host; Hadoop LocalJobRunner and Spark local threads",
+    "timing": "fresh process including startup, read, aggregation and output; validation excluded"
+  },
+  "trials": [
+    {
+      "rows": 30000000,
+      "engine": "pandas",
+      "workers": 1,
+      "repeat": 0,
+      "shuffle_mode": "standard",
+      "seconds": 33.08677589986473,
+      "peak_tree_rss_bytes": 170622976,
+      "cpu_seconds": 31.4375,
+      "mean_cpu_cores": 0.9501530186907249,
+      "process_read_bytes": 1256056646,
+      "process_write_bytes": 7702594,
+      "records_per_second": 906706.657995125,
+      "engine_metrics": {},
+      "fingerprint": {
+        "rows": 360377,
+        "sum_sha256": "42d6f31e96b8eb9697fd9a589e1256caf1736320d3a44faf9186004618813685",
+        "xor_sha256": "9eeaab19e027649909b5b149cca4ee2968174bd45c3093f040baf095407aa533"
+      }
+    },
+    {
+      "rows": 30000000,
+      "engine": "mapreduce",
+      "workers": 8,
+      "repeat": 0,
+      "shuffle_mode": "standard",
+      "seconds": 68.84895019978285,
+      "peak_tree_rss_bytes": 529080320,
+      "cpu_seconds": 573.71875,
+      "mean_cpu_cores": 8.333006506783446,
+      "process_read_bytes": 3706022173,
+      "process_write_bytes": 2413563428,
+      "records_per_second": 435736.49144899554,
+      "engine_metrics": {
+        "map_output_bytes": 3480929693,
+        "reduce_shuffle_bytes": 370185974,
+        "spilled_records": 90468309,
+        "map_input_records": 30000000,
+        "reduce_input_records": 13795489,
+        "cpu_ms": 0
+      },
+      "fingerprint": {
+        "rows": 360377,
+        "sum_sha256": "42d6f31e96b8eb9697fd9a589e1256caf1736320d3a44faf9186004618813685",
+        "xor_sha256": "9eeaab19e027649909b5b149cca4ee2968174bd45c3093f040baf095407aa533"
+      }
+    },
+    {
+      "rows": 30000000,
+      "engine": "spark",
+      "workers": 8,
+      "repeat": 0,
+      "shuffle_mode": "standard",
+      "seconds": 43.62855250015855,
+      "peak_tree_rss_bytes": 1029455872,
+      "cpu_seconds": 309.0625,
+      "mean_cpu_cores": 7.083950355650164,
+      "process_read_bytes": 1750893614,
+      "process_write_bytes": 548233352,
+      "records_per_second": 687623.0881116438,
+      "engine_metrics": {
+        "shuffle_read_bytes": 93873491,
+        "shuffle_write_bytes": 93873491,
+        "disk_spill_bytes": 352182048,
+        "memory_spill_bytes": 1977114880,
+        "executor_cpu_ns": 228015625000,
+        "peak_task_execution_memory_bytes": 25649588,
+        "input_bytes": 1241198068,
+        "tasks": 32
+      },
+      "fingerprint": {
+        "rows": 360377,
+        "sum_sha256": "42d6f31e96b8eb9697fd9a589e1256caf1736320d3a44faf9186004618813685",
+        "xor_sha256": "9eeaab19e027649909b5b149cca4ee2968174bd45c3093f040baf095407aa533"
+      }
+    }
+  ]
+}

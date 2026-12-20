@@ -1,0 +1,72 @@
+{
+  "metadata": {
+    "platform": "Windows-10-10.0.26200-SP0",
+    "python": "3.11.0 (main, Oct 24 2022, 18:26:48) [MSC v.1933 64 bit (AMD64)]",
+    "logical_cpus": 16,
+    "physical_cpus": 12,
+    "total_memory_bytes": 16831942656,
+    "available_memory_at_start": 1701380096,
+    "java": "openjdk version \"21.0.7\" 2025-04-15 LTS\nOpenJDK Runtime Environment Temurin-21.0.7+6 (build 21.0.7+6-LTS)\nOpenJDK 64-Bit Server VM Temurin-21.0.7+6 (build 21.0.7+6-LTS, mixed mode, sharing)",
+    "heap": "640m",
+    "mode": "single host; Hadoop LocalJobRunner and Spark local threads",
+    "timing": "fresh process including startup, read, aggregation and output; validation excluded"
+  },
+  "trials": [
+    {
+      "rows": 10000000,
+      "engine": "mapreduce",
+      "workers": 8,
+      "repeat": 0,
+      "shuffle_mode": "standard",
+      "seconds": 22.274362199939787,
+      "peak_tree_rss_bytes": 493445120,
+      "cpu_seconds": 177.375,
+      "mean_cpu_cores": 7.9631909730048065,
+      "process_read_bytes": 1171149861,
+      "process_write_bytes": 724862968,
+      "records_per_second": 448946.6369558735,
+      "engine_metrics": {
+        "map_output_bytes": 1160313754,
+        "reduce_shuffle_bytes": 128856967,
+        "spilled_records": 26941323,
+        "map_input_records": 10000000,
+        "reduce_input_records": 4799443,
+        "cpu_ms": 0
+      },
+      "fingerprint": {
+        "rows": 360372,
+        "sum_sha256": "902511d73fc0b8c82e1e7c304a9485b3b6d882f5b278f38217d390b567389234",
+        "xor_sha256": "725b92e345217bf6e7964df3a389c23f88637ea05b7f02b5e102a43a469664b6"
+      }
+    },
+    {
+      "rows": 10000000,
+      "engine": "spark",
+      "workers": 8,
+      "repeat": 0,
+      "shuffle_mode": "standard",
+      "seconds": 20.27416630042717,
+      "peak_tree_rss_bytes": 977854464,
+      "cpu_seconds": 123.71875,
+      "mean_cpu_cores": 6.102285448718712,
+      "process_read_bytes": 626189938,
+      "process_write_bytes": 209033698,
+      "records_per_second": 493238.53083859256,
+      "engine_metrics": {
+        "shuffle_read_bytes": 44829781,
+        "shuffle_write_bytes": 44829781,
+        "disk_spill_bytes": 111421796,
+        "memory_spill_bytes": 615590088,
+        "executor_cpu_ns": 77203125000,
+        "peak_task_execution_memory_bytes": 25649587,
+        "input_bytes": 406328405,
+        "tasks": 24
+      },
+      "fingerprint": {
+        "rows": 360372,
+        "sum_sha256": "902511d73fc0b8c82e1e7c304a9485b3b6d882f5b278f38217d390b567389234",
+        "xor_sha256": "725b92e345217bf6e7964df3a389c23f88637ea05b7f02b5e102a43a469664b6"
+      }
+    }
+  ]
+}
